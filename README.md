@@ -1,5 +1,7 @@
 <div align="center">
 
+Apartment hunting taught me this one. Listings move fast, inboxes bury them. This pipeline catches them and logs them clean. Paused prototype, limits below, no dedup claim.
+
 # 🏠 Real Estate Lead Tracking & Listing Alert Automation
 
 **One listing email in. One clean row in Google Sheets. No refreshing, no missed leads.**
